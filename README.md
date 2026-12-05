@@ -46,6 +46,7 @@ This project proposes a wearable electronic system that provides additional obst
 ## System Architecture
 
 The system consists of two embedded boards and an Android smartphone.
+![System Block Diagram](marginbuu-block-diagram.png)
 
 ### 1. Obstacle Detection
 
