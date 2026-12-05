@@ -43,6 +43,30 @@ This project proposes a wearable electronic system that provides additional obst
 - Kotlin
 - Android TextToSpeech API
 
+## Repository Files
+
+| File | Description |
+| :--- | :--- |
+| [`sensor_controller.ino`](sensor_controller.ino) | ESP32 DevKit firmware reading left/front/right ultrasonic sensors, driving vibration/servo feedback, and serving status |
+| [`esp32_cam.ino`](esp32_cam.ino) | ESP32-CAM (AI Thinker) firmware providing JPEG snapshot capture over HTTP |
+| [`MainActivity.kt`](MainActivity.kt) | Android Kotlin activity polling sensor status, speaking guidance via TextToSpeech, and checking camera snapshots |
+| [`AndroidManifest.xml`](AndroidManifest.xml) | Android application manifest declaring permissions and components |
+| [`build.gradle.kts`](build.gradle.kts) | Gradle build configuration for the Android project |
+| [`gradle.properties`](gradle.properties) | Gradle JVM and AndroidX build properties |
+| [`settings.gradle.kts`](settings.gradle.kts) | Gradle repository and module settings (`MarginBuu`) |
+| [`project_config.example.json`](project_config.example.json) | Example configuration settings for the prototype |
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | Detailed hardware and software system architecture documentation |
+| [`WIRING.md`](WIRING.md) | Pinout and hardware wiring guide for sensors, actuators, and ESP32 boards |
+| [`SETUP.md`](SETUP.md) | Environment setup instructions for firmware and Android app |
+| [`TEST_PLAN.md`](TEST_PLAN.md) | Staged testing and validation procedures |
+| [`DEMO_SCRIPT.md`](DEMO_SCRIPT.md) | Demonstration flow and walkthrough notes |
+| [`ROADMAP.md`](ROADMAP.md) | Planned enhancements and future development milestones |
+| [`SAFETY_AND_LIMITATIONS.md`](SAFETY_AND_LIMITATIONS.md) | Prototype safety guidelines, operational limits, and disclaimers |
+| [`PROJECT_REPORT.md`](PROJECT_REPORT.md) | Technical project report and system summary |
+| [`MarginBuu_IEEE_Format_Paper.docx`](MarginBuu_IEEE_Format_Paper.docx) | Project paper formatted in IEEE style |
+| [`GITHUB_DESCRIPTION.txt`](GITHUB_DESCRIPTION.txt) | Repository summary text |
+| [`marginbuu-block-diagram.png`](marginbuu-block-diagram.png) | System block diagram showing ultrasonic sensing, ESP32 processing, ESP32-CAM, vibration alert, and Android guidance |
+
 ## System Architecture
 
 The system consists of two embedded boards and an Android smartphone.
